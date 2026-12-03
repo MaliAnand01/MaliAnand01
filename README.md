@@ -72,17 +72,4 @@ Day to day that means **Next.js and React** on the front, **Node.js or Spring Bo
 
 <br/>
 
-## Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MaliAnand01&bg_color=0b0f17&color=8b95a7&line=22d3ee&point=a78bfa&area=true&area_color=22d3ee&hide_border=true&radius=12" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MaliAnand01&show_icons=true&hide_border=true&count_private=true&bg_color=0b0f17&title_color=f3f4f6&text_color=8b95a7&icon_color=22d3ee&border_radius=12" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaliAnand01&layout=compact&hide_border=true&langs_count=6&bg_color=0b0f17&title_color=f3f4f6&text_color=8b95a7&border_radius=12" height="165" />
-</p>
-
-<br/>
-
 <p align="center"><sub>Full Stack Developer at Tzar Digital Agency · MCA at LPU (2026) · learning cloud architecture on AWS · open to full-time roles</sub></p>
