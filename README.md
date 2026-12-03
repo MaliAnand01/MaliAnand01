@@ -15,6 +15,20 @@ Day to day that means **Next.js and React** on the front, **Node.js or Spring Bo
 
 <br/>
 
+## Work at Tzar
+
+<sub>Full Stack Developer · Mumbai · Jun 2026 – present (intern → full-time)</sub>
+
+| Product | What I did | Stack |
+|---|---|---|
+| **[KaamMilega](https://kaammilega.com)** | Built ~80% of a multilingual jobs, skills and on-demand services platform: recruiter workspace, Instant Milega bookings with Maps routing, wallet and payments, 5-language i18n, push notifications, admin panel | Next.js · Go · Postgres · MongoDB · Firebase |
+| **[BizMart](https://bizmartv1.vercel.app)** | Built alone: B2B wholesale marketplace with categories, trending products and RFQ posting | Next.js · TypeScript · Zustand |
+| **[Clicks4Coupon](https://clicks4coupon.xyz)** | Built alone: click-tracking and affiliate platform with link rotation, S2S postbacks and a campaign dashboard | React · Express · Docker |
+| **[ARSO Events](https://arsoeventsv2.vercel.app)** | Built alone: event-company website with gallery, services and enquiry form | Astro · Tailwind |
+| **[tzar.co](https://tzar.co)** | Rebuilt service pages with custom illustrations and GSAP motion | Next.js · GSAP |
+
+<br/>
+
 ## Stack
 
 <p>
@@ -74,4 +88,4 @@ Day to day that means **Next.js and React** on the front, **Node.js or Spring Bo
 
 <br/>
 
-<p align="center"><sub>Currently: MCA at LPU (2026) · learning cloud architecture on AWS · open to full-time roles</sub></p>
+<p align="center"><sub>Full Stack Developer at Tzar · MCA at LPU (2026) · learning cloud architecture on AWS · open to full-time roles</sub></p>
