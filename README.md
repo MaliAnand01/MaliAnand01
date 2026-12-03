@@ -50,11 +50,7 @@ Day to day that means **Next.js and React** on the front, **Node.js or Spring Bo
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/MaliAnand01/Atmos"><img src="./assets/atmos.svg" width="100%" /></a><br/><sub><a href="https://github.com/MaliAnand01/Atmos">code</a></sub></td>
-<td width="50%"><a href="https://ashrenv2.vercel.app"><img src="./assets/ashren.svg" width="100%" /></a><br/><sub><a href="https://ashrenv2.vercel.app">live ↗</a> · <a href="https://github.com/MaliAnand01/ashrenv2">code</a></sub></td>
-</tr>
-<tr>
 <td width="50%"><a href="https://itsshopease.vercel.app"><img src="./assets/shopease.svg" width="100%" /></a><br/><sub><a href="https://itsshopease.vercel.app">live ↗</a> · <a href="https://github.com/MaliAnand01/Shopease_Pro">code</a></sub></td>
-<td width="50%"><a href="https://wandersyncfs.vercel.app"><img src="./assets/wandersync.svg" width="100%" /></a><br/><sub><a href="https://wandersyncfs.vercel.app">live ↗</a> · <a href="https://github.com/MaliAnand01/TD_F07_Project">code</a></sub></td>
 </tr>
 </table>
 
@@ -64,6 +60,7 @@ Day to day that means **Next.js and React** on the front, **Node.js or Spring Bo
 
 | Project | What it is | Links |
 |---|---|---|
+| WanderSync | Travel planner: destination search, live weather, itinerary and budget | [live](https://wandersyncfs.vercel.app) · [code](https://github.com/MaliAnand01/TD_F07_Project) |
 | Luvia | Skincare storefront | [live](https://luvia.vercel.app) |
 | Aurelia Jewels | Jewellery storefront | [live](https://aurelia-sooty.vercel.app) · [code](https://github.com/MaliAnand01/AURELIA_JEWELS) |
 | Reverb | Music player in React | [live](https://reverb-pi.vercel.app) · [code](https://github.com/MaliAnand01/Reverb_react_music_app) |
