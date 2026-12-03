@@ -72,4 +72,13 @@ Day to day that means **Next.js and React** on the front, **Node.js or Spring Bo
 
 <br/>
 
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MaliAnand01/MaliAnand01/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/MaliAnand01/MaliAnand01/output/snake-light.svg" width="100%" alt="contribution graph" />
+</picture>
+
+<br/>
+
 <p align="center"><sub>Full Stack Developer at Tzar Digital Agency · MCA at LPU (2026) · learning cloud architecture on AWS · open to full-time roles</sub></p>
