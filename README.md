@@ -31,52 +31,16 @@ Day to day that means **Next.js and React** on the front, **Node.js or Spring Bo
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://crm-with-dialer.vercel.app"><img src="https://image.thum.io/get/width/800/crop/480/https://crm-with-dialer.vercel.app" width="100%" /></a>
-<h3>CRM with Dialer</h3>
-Sales CRM with lead pipelines and a dialer built into the workflow.<br/><br/>
-<code>Next.js</code> <code>TypeScript</code> <code>Zustand</code> <code>Tailwind</code><br/><br/>
-<a href="https://crm-with-dialer.vercel.app">Live ↗</a> · <a href="https://github.com/MaliAnand01/CRM-with-dialer">Code</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://interview-ai-rho-two.vercel.app"><img src="https://image.thum.io/get/width/800/crop/480/https://interview-ai-rho-two.vercel.app" width="100%" /></a>
-<h3>PrepAI</h3>
-Compares a job description with your resume and generates questions, a skill-gap report and a roadmap.<br/><br/>
-<code>React</code> <code>Spring Boot</code> <code>Docker</code><br/><br/>
-<a href="https://interview-ai-rho-two.vercel.app">Live ↗</a> · <a href="https://github.com/MaliAnand01/interviewAi">Code</a>
-</td>
+<td width="50%"><a href="https://crm-with-dialer.vercel.app"><img src="./assets/crm.svg" width="100%" /></a><br/><sub><a href="https://crm-with-dialer.vercel.app">live ↗</a> · <a href="https://github.com/MaliAnand01/CRM-with-dialer">code</a></sub></td>
+<td width="50%"><a href="https://github.com/MaliAnand01/interviewAi"><img src="./assets/prepai.svg" width="100%" /></a><br/><sub><a href="https://github.com/MaliAnand01/interviewAi">code</a></sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://atmosevent.vercel.app"><img src="https://image.thum.io/get/width/800/crop/480/https://atmosevent.vercel.app" width="100%" /></a>
-<h3>Atmos</h3>
-Event discovery and booking by vibe. Spring Boot handles ticketing, React handles the experience.<br/><br/>
-<code>React</code> <code>Spring Boot</code> <code>MySQL</code><br/><br/>
-<a href="https://atmosevent.vercel.app">Live ↗</a> · <a href="https://github.com/MaliAnand01/Atmos">Code</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://ashrenv2.vercel.app"><img src="https://image.thum.io/get/width/800/crop/480/https://ashrenv2.vercel.app" width="100%" /></a>
-<h3>Ashren</h3>
-E-commerce storefront with scroll-driven animation.<br/><br/>
-<code>Next.js</code> <code>TypeScript</code> <code>GSAP</code> <code>Framer Motion</code><br/><br/>
-<a href="https://ashrenv2.vercel.app">Live ↗</a> · <a href="https://github.com/MaliAnand01/ashrenv2">Code</a>
-</td>
+<td width="50%"><a href="https://github.com/MaliAnand01/Atmos"><img src="./assets/atmos.svg" width="100%" /></a><br/><sub><a href="https://github.com/MaliAnand01/Atmos">code</a></sub></td>
+<td width="50%"><a href="https://ashrenv2.vercel.app"><img src="./assets/ashren.svg" width="100%" /></a><br/><sub><a href="https://ashrenv2.vercel.app">live ↗</a> · <a href="https://github.com/MaliAnand01/ashrenv2">code</a></sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://itsshopease.vercel.app"><img src="https://image.thum.io/get/width/800/crop/480/https://itsshopease.vercel.app" width="100%" /></a>
-<h3>ShopEase Pro</h3>
-Storefront with auth, protected routes, a persistent cart and an admin dashboard.<br/><br/>
-<code>React</code> <code>Supabase</code> <code>Tailwind</code><br/><br/>
-<a href="https://itsshopease.vercel.app">Live ↗</a> · <a href="https://github.com/MaliAnand01/Shopease_Pro">Code</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://wandersyncfs.vercel.app"><img src="https://image.thum.io/get/width/800/crop/480/https://wandersyncfs.vercel.app" width="100%" /></a>
-<h3>WanderSync</h3>
-Travel planning app.<br/><br/>
-<code>JavaScript</code><br/><br/>
-<a href="https://wandersyncfs.vercel.app">Live ↗</a> · <a href="https://github.com/MaliAnand01/TD_F07_Project">Code</a>
-</td>
+<td width="50%"><a href="https://itsshopease.vercel.app"><img src="./assets/shopease.svg" width="100%" /></a><br/><sub><a href="https://itsshopease.vercel.app">live ↗</a> · <a href="https://github.com/MaliAnand01/Shopease_Pro">code</a></sub></td>
+<td width="50%"><a href="https://wandersyncfs.vercel.app"><img src="./assets/wandersync.svg" width="100%" /></a><br/><sub><a href="https://wandersyncfs.vercel.app">live ↗</a> · <a href="https://github.com/MaliAnand01/TD_F07_Project">code</a></sub></td>
 </tr>
 </table>
 
