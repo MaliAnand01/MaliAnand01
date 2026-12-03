@@ -15,7 +15,7 @@ Day to day that means **Next.js and React** on the front, **Node.js or Spring Bo
 
 <br/>
 
-## Work at Tzar
+## Work at Tzar Digital Agency
 
 <sub>Full Stack Developer · Mumbai · Jun 2026 – present (intern → full-time)</sub>
 
@@ -85,4 +85,4 @@ Day to day that means **Next.js and React** on the front, **Node.js or Spring Bo
 
 <br/>
 
-<p align="center"><sub>Full Stack Developer at Tzar · MCA at LPU (2026) · learning cloud architecture on AWS · open to full-time roles</sub></p>
+<p align="center"><sub>Full Stack Developer at Tzar Digital Agency · MCA at LPU (2026) · learning cloud architecture on AWS · open to full-time roles</sub></p>
