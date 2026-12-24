@@ -21,7 +21,7 @@ Day to day that means **Next.js and React** on the front, **Node.js or Spring Bo
 
 | Product | What I did | Stack |
 |---|---|---|
-| **[KaamMilega](https://kaammilega.com)** | Built ~80% of a multilingual jobs, skills and on-demand services platform: recruiter workspace, Instant Milega bookings with Maps routing, wallet and payments, 5-language i18n, push notifications, admin panel | Next.js · Go · Postgres · MongoDB · Firebase |
+| **[KaamMilega](https://kaammilega.com)** | Built most of a multilingual jobs, skills and on-demand services platform: recruiter workspace, Instant Milega bookings with Maps routing, wallet and payments, 5-language i18n, push notifications, admin panel | Next.js · Go · Postgres · MongoDB · Firebase |
 | **[BizMart](https://bizmartv1.vercel.app)** | Built alone: B2B wholesale marketplace with categories, trending products and RFQ posting | Next.js · TypeScript · Zustand |
 | **[Clicks4Coupon](https://clicks4coupon.xyz)** | Built alone: click-tracking and affiliate platform with link rotation, S2S postbacks and a campaign dashboard | React · Express · Docker |
 | **[ARSO Events](https://arsoeventsv2.vercel.app)** | Built alone: event-company website with gallery, services and enquiry form | Astro · Tailwind |
@@ -49,7 +49,7 @@ Day to day that means **Next.js and React** on the front, **Node.js or Spring Bo
 <td width="50%"><a href="https://github.com/MaliAnand01/interviewAi"><img src="./assets/prepai.svg" width="100%" /></a><br/><sub><a href="https://github.com/MaliAnand01/interviewAi">code</a></sub></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/MaliAnand01/Atmos"><img src="./assets/atmos.svg" width="100%" /></a><br/><sub><a href="https://github.com/MaliAnand01/Atmos">code</a></sub></td>
+<td width="50%"><a href="https://theatmos.vercel.app"><img src="./assets/atmos.svg" width="100%" /></a><br/><sub><a href="https://theatmos.vercel.app">live ↗</a> · <a href="https://github.com/MaliAnand01/Atmos">code</a></sub></td>
 <td width="50%"><a href="https://itsshopease.vercel.app"><img src="./assets/shopease.svg" width="100%" /></a><br/><sub><a href="https://itsshopease.vercel.app">live ↗</a> · <a href="https://github.com/MaliAnand01/Shopease_Pro">code</a></sub></td>
 </tr>
 </table>
@@ -63,9 +63,9 @@ Day to day that means **Next.js and React** on the front, **Node.js or Spring Bo
 | WanderSync | Travel planner: destination search, live weather, itinerary and budget | [live](https://wandersyncfs.vercel.app) · [code](https://github.com/MaliAnand01/TD_F07_Project) |
 | Luvia | Skincare storefront | [live](https://luvia.vercel.app) |
 | Aurelia Jewels | Jewellery storefront | [live](https://aurelia-sooty.vercel.app) · [code](https://github.com/MaliAnand01/AURELIA_JEWELS) |
-| Reverb | Music player in React | [live](https://reverb-pi.vercel.app) · [code](https://github.com/MaliAnand01/Reverb_react_music_app) |
+| Reverb | Music player in React | [code](https://github.com/MaliAnand01/Reverb_react_music_app) |
 | CinematicPulse | Movie discovery on TMDB + Appwrite | [code](https://github.com/MaliAnand01/CinematicPulse_ReactApp) |
-| macOS Portfolio | Portfolio styled as a macOS desktop | [live](https://anandsundesha.vercel.app) · [code](https://github.com/MaliAnand01/MacOs_Portfolio) |
+| macOS Portfolio | Portfolio styled as a macOS desktop | [code](https://github.com/MaliAnand01/MacOs_Portfolio) |
 | Spring Boot practice | Event & student management APIs | [event](https://github.com/MaliAnand01/EventManagement_Spring) · [student](https://github.com/MaliAnand01/StudentManagement_Spring) |
 
 </details>
