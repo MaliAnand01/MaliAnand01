@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Anand Mali — Full Stack Developer" />
+  <img src="./assets/banner.svg" width="100%" alt="Anand Sundesha — Full Stack Developer" />
 </p>
 
 <p align="center">
   <a href="https://anandsundesha.vercel.app"><img src="https://img.shields.io/badge/portfolio-0b0f17?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/anand-mali-088652254/"><img src="https://img.shields.io/badge/linkedin-0b0f17?style=for-the-badge&logo=linkedin&logoColor=22d3ee" /></a>
+  <a href="https://www.linkedin.com/in/anand-sundesha"><img src="https://img.shields.io/badge/linkedin-0b0f17?style=for-the-badge&logo=linkedin&logoColor=22d3ee" /></a>
   <a href="mailto:anandsundesha@gmail.com"><img src="https://img.shields.io/badge/email-0b0f17?style=for-the-badge&logo=gmail&logoColor=a78bfa" /></a>
 </p>
 
